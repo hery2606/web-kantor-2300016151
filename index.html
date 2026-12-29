@@ -1,3 +1,67 @@
 <!DOCTYPE html>
-<html><head><title>Web Kantor - 2300016151</title></head>
-<body><h1>Portal Kantor</h1><p>Versi 1 - NIM 2300016151</p></body></html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Kantor - 2300016151</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#eeece6; color:#1c2430; font:16px/1.6 "Segoe UI", Arial, sans-serif; }
+  header { background:#12324a; color:#fff; border-bottom:4px solid #d9a21b; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 24px; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; padding-top:18px; padding-bottom:18px; }
+  h1 { font:600 24px Georgia, serif; }
+  .versi { font:13px Consolas, monospace; border:1px solid #d9a21b; color:#f3c95a; padding:3px 10px; }
+  main { padding:36px 0; }
+  .kartu { background:#fff; border:1px solid #d5d1c6; display:grid; grid-template-columns:200px 1fr; }
+  .inisial { background:#1b4565; color:#fff; font:52px Georgia, serif; display:flex; align-items:center; justify-content:center; }
+  .data { padding:24px 28px; }
+  h2 { font:600 26px Georgia, serif; }
+  .peran { color:#6b7280; margin-bottom:14px; }
+  table { width:100%; border-collapse:collapse; }
+  td { padding:8px 0; border-top:1px solid #e8e5dc; vertical-align:top; }
+  td:first-child { width:140px; color:#6b7280; }
+  h3 { font:600 18px Georgia, serif; margin:32px 0 10px; }
+  ol { list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  li { background:#fff; border-top:3px solid #12324a; padding:14px 16px; }
+  li b { display:block; }
+  footer { border-top:1px solid #d5d1c6; font-size:13px; color:#6b7280; padding:16px 0 32px; }
+  @media (max-width:640px) {
+    .kartu, ol { grid-template-columns:1fr; }
+    .inisial { padding:24px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Portal Kantor</h1>
+    <span class="versi">Versi 2</span>
+  </div>
+</header>
+<main class="wrap">
+  <section class="kartu">
+    <div class="inisial">HA</div>
+    <div class="data">
+      <h2>Heri Arista</h2>
+      <p class="peran">Mahasiswa Sistem Informasi</p>
+      <table>
+        <tr><td>NIM</td><td>2300016151</td></tr>
+        <tr><td>Fakultas</td><td>Sains dan Teknologi Terapan</td></tr>
+        <tr><td>Kampus</td><td>Universitas Ahmad Dahlan, Yogyakarta</td></tr>
+        <tr><td>Email</td><td>2300016151@webmail.uad.ac.id</td></tr>
+        <tr><td>GitHub</td><td>hery2606</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <h3>Alur rilis portal ini</h3>
+  <ol>
+    <li><b>1. Push</b>Kode dikirim ke GitHub.</li>
+    <li><b>2. Test</b>File, NIM, dan penutup HTML diperiksa.</li>
+    <li><b>3. Deploy</b>Runner memasang container baru.</li>
+  </ol>
+</main>
+<footer class="wrap">Praktikum Infrastruktur TI Organisasi - NIM 2300016151</footer>
+</body>
+</html>
