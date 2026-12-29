@@ -1,0 +1,23 @@
+name: CI-CD Web Kantor
+on:
+  push:
+    branches: [main]
+jobs:
+  test:            # CI: dicek di server GitHub
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Cek file ada dan berisi NIM
+        run: |
+          test -f index.html
+          grep -q "NIM" index.html
+      - name: Cek HTML ditutup dengan benar
+        run: grep -q "</html>" index.html
+  deploy:          # CD: dijalankan di laptop (WSL)
+    needs: test
+    runs-on: self-hosted
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker build -t web-kantor:${{ github.sha }} .
+      - run: docker rm -f web-kantor || true
+      - run: docker run -d --name web-kantor -p 8080:80 web-kantor:${{ github.sha }}
